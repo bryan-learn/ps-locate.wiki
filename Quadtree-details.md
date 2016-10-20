@@ -1,0 +1,1 @@
+Data structure containing all perfSonar geolocations stored locally on disk.
