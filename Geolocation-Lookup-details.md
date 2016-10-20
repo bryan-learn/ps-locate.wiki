@@ -1,0 +1,1 @@
+Use locally installed [ip2location lite](http://lite.ip2location.com/database/ip-country-region-city) database.
